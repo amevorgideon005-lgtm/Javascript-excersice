@@ -1,0 +1,144 @@
+/* #themeBtn {
+    position: fixed;
+    /* bottom: 0px; 
+    top: 40%;
+    right: 45%;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 20px 55px;
+    border-radius: 50px;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+#themeBtn::content {
+    
+}
+
+.fa-solid {
+    font-size: 30px;
+    margin-left: 10px;
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    transition: transform 0.5s ease-in-out; 
+}
+
+.fa-solid:active {
+    transform: translateX(-200px);
+    transition: transform 0.2s ease-in-out;
+    animation: slide 2s linear infinite;
+}
+
+@keyframes slide {
+    0% {
+        transform: translateY(0);
+    }
+    10% {
+        vertical-align: left;
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+ @keyframes slide {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}  */
+
+#themeBtn {
+    position: fixed;
+    top: 40%;
+    right: 45%;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 30px 65px;
+    border-radius: 50px;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+.fa-solid {
+    font-size: 30px;
+    position: absolute;
+    right: 15px; /*Adjusted to fit nicely inside the button */
+    top: 50%;
+    transform: translateY(-50%);  /*Centers icon vertically*/ 
+    transition: transform 0.5s ease-in-out; 
+}
+
+/*This handles the toggled state*/ 
+.fa-solid.slide-left {
+    /* Moves the icon left inside the button. Adjust -30px if needed*/ 
+    transform: translate(-30px, -50%); 
+} 
+
+/* .fa-solid::before {
+    content: "☀️"; Font Awesome bowling ball icon
+} */
+
+/* .fa-solid::after {
+    content: "🌙"; Font Awesome moon icon 
+} */
+
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: rgba(10, 0, 0, 0.1);
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #fff;
+}
+
+p {
+    text-align: center;
+    color: #ccc;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+input {
+    padding: 10px;
+    font-size: 1.2rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    padding: 15px;
+    font-size: 1.2rem;
+    background-color: #3e3e46;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+p {
+    font-size: 1.2rem;
+    color: #333;
+    margin-top: 10px;
+}
